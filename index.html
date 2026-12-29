@@ -12,10 +12,13 @@
         <p>Manage your tasks efficiently</p>
 
         <form>
-            <input type="text" id="taskinput" placeholder="add a new task">
+            <label for="taskinput">Task:</label>
+            <input  type="text" id="taskinput" placeholder="add a new task">
             <button type="submit">Add Task</button>
         
-            <select>
+            <label for="priority">Priority:</label>
+            <select id="priority" name="priority">
+                <span class="priority-label level">Priority:</span>
                 <option value="low">Low</option>
                 <option value="medium">Medium</option>
                 <option value="high">High</option>
@@ -28,6 +31,26 @@
     <main>
         <section id="todo" class="column">
             <h2>To Do</h2>
+            <article class="task">
+                <h3 placeholder="Task 1">Design HomePage</h3>
+                <time datetime="2026-12-29">Due:dec 29, 2026</time>
+            </article>
+            <article class="task">
+                <h3 placeholder="Task 1">create column cards</h3>
+                <time datetime="2026-12-29">Due:dec 29, 2026</time>
+            </article>
+            <article class="task">
+                <h3 placeholder="Task 1">Implement user authentication</h3>
+                <time datetime="2026-12-29">Due:dec 29, 2026</time>
+            </article>
+            <article class="task">
+                <h3 placeholder="Task 1">Write unit tests</h3>
+                <time datetime="2026-12-20">Due:dec 20, 2026</time>
+            </article>
+            <article class="task">
+                <h3 placeholder="Task 1">Build the navigation bar</h3>
+                <time datetime="2026-12-24">Due:dec 24, 2026</time>
+            </article>
             
         </section>
         <section id="inprogress" class="column">
