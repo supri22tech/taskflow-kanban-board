@@ -3,9 +3,39 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title></title>
+    <title>Taskflow Kanban Board</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    
+    <header>
+        <h1>Taskflow Kanban Board</h1>
+        <p>Manage your tasks efficiently</p>
+
+        <form>
+            <input type="text" id="taskinput" placeholder="add a new task">
+            <button type="submit">Add Task</button>
+        
+            <select>
+                <option value="low">Low</option>
+                <option value="medium">Medium</option>
+                <option value="high">High</option>
+            </select>
+            
+        </form>
+        
+    </header>
+
+    <main>
+        <section id="todo" class="column">
+            <h2>To Do</h2>
+            
+        </section>
+        <section id="inprogress" class="column">
+            <h2>In Progress</h2>
+        </section>
+        <section id="done" class="column">
+            <h2>Done</h2>
+        </section>
+    </main>
 </body>
 </html>
