@@ -1,0 +1,16 @@
+# Taskflow Kanban Board
+
+## Overview
+
+Taskflow Kanban Board is a web-based application designed to help users manage their tasks efficiently 
+using the Kanban methodology. It provides a visual representation of tasks in different stages, 
+allowing users to track progress and prioritize work effectively.
+
+## Features
+-** add new tasks with a title and priority level (low, medium, high). **-
+-** Tasks are displayed in three columns: To Do, In Progress, and Done.
+-** Each task shows its title, creation date, and priority level.
+
+## Technologies used
+- HTML5 for structure
+- CSS3 for styling

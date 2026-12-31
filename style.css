@@ -1,0 +1,131 @@
+*{
+    box-sizing:border-box;
+}
+
+header{
+    padding:20px;
+    display:flex;
+    flex-wrap:wrap;
+    align-items:center;
+    justify-content:space-between;
+    gap:16px;
+    color:#F3F4F6;
+}
+
+form{
+    
+    display:flex;
+    flex-wrap:wrap;
+    align-items:center;
+    justify-content:space-between;
+    gap:16px;
+    margin:0px;
+}
+
+.form-control{
+    padding:8px 12px;
+    border-radius:15px;
+    background-color:#2a2a32;
+    border:none;
+    color:#f3f4f6;
+}
+
+:root{
+    --priority-low-bg: #14532d;
+    --priority-low-text: #bbf7d0;
+
+    /* Medium: Dark charcoal text on warm golden yellow (~10.5:1 contrast) */
+    --priority-medium-bg: #facc15;
+    --priority-medium-text: #1c1917;
+
+    /* High: Light soft red text on deep crimson (~6.8:1 contrast) */
+    --priority-high-bg: #7f1d1d;
+    --priority-high-text: #fecaca;
+}
+
+body{
+    font-family: Arial, sans-serif;
+    margin:0;
+    padding:0;
+    background-color:#171717;
+}
+
+main{
+    display:grid;
+    grid-template-columns:repeat(3, 1fr);
+    gap:20px;
+    padding:10px;
+}
+
+.column{
+    background-color:#1e1e24;
+    padding:10px;
+    border-radius:5px;
+    margin-top:20px;
+    box-shadow:0 3px 5px rgba(0,0,0,0.1);
+}
+
+.column h2 {
+    color: #f3f4f6;
+    margin-top: 0;
+}
+
+.task{
+    background-color:#2a2a32;
+    padding:5px 10px;
+    border-radius:5px;
+    box-shadow:0 4px 10px rgba(0,0,0,0.2);
+    margin:10px;
+}
+
+.priority-label{
+    display:inline-block; 
+    border-radius: 46px;
+    width:fit-content;
+    height:fit-content;
+    font-weight:bold;
+    margin:5px;
+    font-size: 0.8rem;
+    padding:4px 10px;
+}
+
+
+@media (max-width: 700px) {
+    main {
+        grid-template-columns: 1fr;
+    }
+}
+
+.low{
+    background-color:var(--priority-low-bg);
+    color: var(--priority-low-text);
+}
+
+.medium{
+    background-color:var(--priority-medium-bg);
+    color: var(--priority-medium-text);
+}
+
+.high{
+    background-color:var(--priority-high-bg);
+    color: var(--priority-high-text);
+}
+
+
+h3{
+    margin:0 0 12px 0;
+    font-size:1.05rem;
+    color: #f3f4f6;
+}
+
+.task-info{
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    gap:16px;
+}
+
+time{
+    color: #9ca3af;
+    font-size: 11px;
+}

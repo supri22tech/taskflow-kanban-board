@@ -8,17 +8,17 @@
 </head>
 <body>
     <header>
-        <h1>Taskflow Kanban Board</h1>
-        <p>Manage your tasks efficiently</p>
-
+        <div>
+            <h1>Taskflow Kanban Board</h1>
+            <p>Manage your tasks efficiently</p>
+        </div>
         <form>
             <label for="taskinput">Task:</label>
-            <input  type="text" id="taskinput" placeholder="add a new task">
-            <button type="submit">Add Task</button>
+            <input class="form-control" type="text" id="taskinput" placeholder="add a new task">
+            <button class="form-control" type="submit">Add Task</button>
         
             <label for="priority">Priority:</label>
-            <select id="priority" name="priority">
-                <span class="priority-label level">Priority:</span>
+            <select id="priority" name="priority" class="form-control">
                 <option value="low">Low</option>
                 <option value="medium">Medium</option>
                 <option value="high">High</option>
@@ -30,34 +30,57 @@
 
     <main>
         <section id="todo" class="column">
-            <h2>To Do</h2>
+            <h2>To Do (3)</h2>
             <article class="task">
-                <h3 placeholder="Task 1">Design HomePage</h3>
-                <time datetime="2026-12-29">Due:dec 29, 2026</time>
+                <h3>Setup project repository</h3>
+                <div class="task-info">
+                <time datetime="2026-12-29">Dec 29, 2026</time>
+                <span class="priority-label high">High</span>
+                </div>
             </article>
             <article class="task">
-                <h3 placeholder="Task 1">create column cards</h3>
-                <time datetime="2026-12-29">Due:dec 29, 2026</time>
+                <h3>create column cards</h3>
+                <div class="task-info">
+                <time datetime="2026-12-29">Dec 29, 2026</time>
+                <span class="priority-label medium">Medium</span>
+                </div>
             </article>
             <article class="task">
-                <h3 placeholder="Task 1">Implement user authentication</h3>
-                <time datetime="2026-12-29">Due:dec 29, 2026</time>
+                <h3>Implement user authentication</h3>
+                <div class="task-info">
+                <time datetime="2026-12-29">Dec 29, 2026</time>
+                <span class="priority-label low">Low</span>
+                </div>
             </article>
-            <article class="task">
-                <h3 placeholder="Task 1">Write unit tests</h3>
-                <time datetime="2026-12-20">Due:dec 20, 2026</time>
-            </article>
-            <article class="task">
-                <h3 placeholder="Task 1">Build the navigation bar</h3>
-                <time datetime="2026-12-24">Due:dec 24, 2026</time>
-            </article>
-            
         </section>
+
         <section id="inprogress" class="column">
-            <h2>In Progress</h2>
+            <h2>In Progress (2)</h2>
+            <article class="task">
+                <h3>structure the project</h3>
+                <div class="task-info">
+                <time datetime="2026-12-29">Dec 29, 2026</time>
+                <span class="priority-label high">High</span>
+                </div>
+            </article>
+            <article class="task">
+                <h3>validate the implementation</h3>
+                <div class="task-info">
+                <time datetime="2026-12-29">Dec 29, 2026</time>
+                <span class="priority-label medium">Medium</span>
+                </div>
+            </article>
         </section>
+
         <section id="done" class="column">
-            <h2>Done</h2>
+            <h2>Done (1)</h2>
+            <article class="task">
+                <h3>Implement home page</h3>
+                <div class="task-info">
+                <time datetime="2026-12-29">Dec 29, 2026</time>
+                <span class="priority-label low">Low</span>
+                </div>
+            </article>
         </section>
     </main>
 </body>
